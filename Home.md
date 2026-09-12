@@ -26,3 +26,6 @@ En el `Main` de este paquete, el bucle también recorre 100,000 veces, decide el
 
 Al final, ambos `Main` imprimen la memoria usada antes y después de crear los objetos, además de cuántos "objetos pesados" se llegaron a crear realmente. En la versión sin Flyweight ese número siempre va a ser igual a la cantidad total de pingüinos simulados, porque cada uno es independiente. En la versión con Flyweight, ese número se queda fijo en la cantidad de tipos distintos que existan (en este caso dos), sin importar si se simulan cien, mil o cien mil pingüinos. Esa diferencia es justamente lo que se refleja en el consumo de memoria: la versión con Flyweight debería mostrar un número bastante menor en "Memory consumed" comparado con la versión sin Flyweight, aunque ambas estén simulando exactamente la misma cantidad de pinguïinos.
 
+## Diagrama UML 
+<img width="725" height="449" alt="image" src="https://github.com/user-attachments/assets/72d5da8f-ca80-4923-a3a6-dddd10586ecf" />
+
